@@ -1,14 +1,14 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { MessageCircle, X, Send, Sparkles } from "lucide-react";
+import { MessageCircle, X, Send } from "lucide-react";
 
 export default function FloatingWhatsApp() {
   const [isOpen, setIsOpen] = useState(false);
   const [hasPopped, setHasPopped] = useState(false);
 
   useEffect(() => {
-    // Show gentle balloon popup after 4 seconds
+    // Show subtle notification badge after 4 seconds
     const timer = setTimeout(() => {
       setHasPopped(true);
     }, 4000);
@@ -22,29 +22,26 @@ export default function FloatingWhatsApp() {
     <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end">
       {/* Floating Card Popup if opened */}
       {isOpen && (
-        <div className="mb-3 w-80 sm:w-88 rounded-2xl bg-white shadow-2xl border border-slate-200 overflow-hidden animate-in slide-in-from-bottom-5 duration-200">
+        <div className="mb-3 w-80 sm:w-88 bg-white border border-slate-200 rounded-2xl shadow-xl overflow-hidden animate-in slide-in-from-bottom-3 duration-150">
           {/* Header Card */}
-          <div className="bg-[#0B192C] text-white p-4 flex items-center justify-between">
+          <div className="bg-[#070F1E] text-white p-4 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="relative">
-                <div className="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold text-lg">
-                  <MessageCircle className="w-6 h-6" />
-                </div>
-                <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-400 border-2 border-[#0B192C]" />
+              <div className="w-9 h-9 rounded-full bg-[#0047FF] text-white flex items-center justify-center font-bold">
+                <MessageCircle className="w-5 h-5" />
               </div>
 
               <div>
-                <div className="font-bold text-sm">3Biru Digital Studio</div>
-                <div className="text-[11px] text-cyan-300 flex items-center gap-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>CS Online • 0882-7678-4058</span>
+                <div className="font-bold text-xs font-sans">Konsultasi 3Biru Digital</div>
+                <div className="text-[11px] text-emerald-400 flex items-center gap-1 font-mono">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse" />
+                  <span>Online (Respon Cepat)</span>
                 </div>
               </div>
             </div>
 
             <button
               onClick={() => setIsOpen(false)}
-              className="text-slate-400 hover:text-white p-1 rounded-lg"
+              className="text-slate-400 hover:text-white p-1 rounded-full transition-colors"
               aria-label="Tutup Chat"
             >
               <X className="w-4 h-4" />
@@ -52,56 +49,52 @@ export default function FloatingWhatsApp() {
           </div>
 
           {/* Body Message */}
-          <div className="p-4 bg-slate-50 space-y-3 text-xs text-slate-700">
-            <div className="bg-white p-3 rounded-xl rounded-tl-none border border-slate-200/90 shadow-2xs space-y-1.5">
-              <p className="font-semibold text-slate-900">
-                Halo Pemilik Usaha! 👋
+          <div className="p-4 bg-slate-50 space-y-2.5 text-xs text-slate-800">
+            <div className="bg-white p-3.5 rounded-xl border border-slate-200 space-y-1.5 shadow-sm">
+              <p className="font-bold text-[#070F1E]">
+                Halo Pemilik Bisnis! 👋
               </p>
-              <p className="leading-relaxed">
-                Ingin konsultasi gratis tentang pembuatan website bisnis, katalog produk, atau sistem order WhatsApp otomatis?
+              <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                Ada yang bisa kami bantu seputar pembuatan website bisnis, katalog produk, atau integrasi order WhatsApp otomatis?
               </p>
-              <p className="text-[10px] text-slate-400 text-right">
-                3Biru Support • Balas dalam ~5 menit
+              <p className="text-[11px] text-slate-400 text-right pt-1 font-mono">
+                Konsultasi gratis 100%
               </p>
             </div>
           </div>
 
           {/* Quick Action Button */}
-          <div className="p-3 bg-white border-t border-slate-100">
+          <div className="p-3.5 bg-white border-t border-slate-100">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-xs flex items-center justify-center gap-2 shadow-sm transition-all"
+              className="w-full inline-flex items-center justify-center gap-2 bg-[#0047FF] hover:bg-[#0038D1] text-white py-2.5 px-4 text-xs font-bold rounded-xl transition-all shadow-sm font-mono"
             >
               <Send className="w-3.5 h-3.5" />
-              <span>Mulai Chat di WhatsApp</span>
+              <span>MULAI CHAT VIA WHATSAPP</span>
             </a>
           </div>
         </div>
       )}
 
-      {/* Floating Pill Mini Notification (when card is closed) */}
-      {!isOpen && hasPopped && (
-        <div
-          onClick={() => setIsOpen(true)}
-          className="mb-2 cursor-pointer bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-slate-200 text-xs text-slate-800 flex items-center gap-2 hover:scale-105 transition-all animate-bounce"
-        >
-          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-          <span className="font-bold text-[11px]">Konsultasi Gratis via WA? Klik di sini!</span>
-        </div>
-      )}
-
-      {/* Main WhatsApp Trigger Button */}
+      {/* Persistent Floating Circle Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white flex items-center justify-center shadow-xl shadow-emerald-500/30 transition-all duration-300 group"
-        aria-label="Buka Chat WhatsApp 3Biru"
+        className="relative group p-3.5 bg-[#0047FF] hover:bg-[#0038D1] text-white rounded-full shadow-lg transition-all active:scale-95"
+        aria-label="Buka Chat WhatsApp"
       >
-        <div className="relative">
-          <MessageCircle className="w-7 h-7 transition-transform group-hover:scale-110" />
-          <span className="absolute -top-1 -right-1 w-3 h-3 bg-[#00D2FF] rounded-full border-2 border-white animate-ping" />
-        </div>
+        <MessageCircle className="w-6 h-6 text-white" />
+
+        {/* Online Indicator Badge */}
+        <span className="absolute top-0 right-0 w-3.5 h-3.5 bg-emerald-500 rounded-full border-2 border-white" />
+
+        {/* Tooltip on Hover */}
+        {!isOpen && (
+          <span className="absolute right-full mr-3 top-1/2 -translate-y-1/2 hidden sm:block whitespace-nowrap bg-[#070F1E] text-white px-3 py-1.5 text-xs rounded-lg shadow-md pointer-events-none font-mono">
+            Chat WhatsApp
+          </span>
+        )}
       </button>
     </div>
   );

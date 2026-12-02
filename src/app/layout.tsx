@@ -1,17 +1,24 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Space_Grotesk, Space_Mono } from "next/font/google";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-jakarta",
+  variable: "--font-space-grotesk",
+  display: "swap",
+});
+
+const spaceMono = Space_Mono({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-space-mono",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: "3Biru Digital Studio | Jasa Pembuatan Website Bisnis & Order WhatsApp UMKM",
   description:
-    "Agensi digital 3Biru melayani pembuatan website bisnis profesional, katalog produk online, dan sistem booking otomatis WhatsApp untuk UMKM dan perusahaan di seluruh Indonesia. Pengerjaan cepat, harga transparan, fokus konversi.",
+    "Agensi digital 3Biru melayani pembuatan website bisnis profesional, e-katalog produk interaktif, dan sistem booking otomatis WhatsApp untuk UMKM dan perusahaan di seluruh Indonesia. Pengerjaan cepat, harga transparan, fokus konversi.",
   keywords: [
     "jasa pembuatan website",
     "website umkm",
@@ -20,6 +27,7 @@ export const metadata: Metadata = {
     "website bisnis profesional",
     "3biru digital studio",
     "3biru.id",
+    "_3biru.id",
     "jasa web jakarta",
     "jasa web surabaya",
     "website konversi tinggi",
@@ -48,8 +56,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className={`${jakarta.variable} scroll-smooth`}>
-      <body className="font-sans min-h-screen bg-white text-[#0B192C] selection:bg-[#0066FF] selection:text-white antialiased">
+    <html
+      lang="id"
+      className={`${spaceGrotesk.variable} ${spaceMono.variable} scroll-smooth`}
+    >
+      <body className="font-sans min-h-screen bg-[#FDFDFE] text-[#070F1E] selection:bg-[#0047FF] selection:text-white antialiased">
         {children}
       </body>
     </html>

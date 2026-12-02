@@ -6,15 +6,11 @@ import {
   ExternalLink,
   Eye,
   CheckCircle2,
-  Sparkles,
   TrendingUp,
-  MessageCircle,
-  Filter,
-  ArrowRight,
-  Shield,
-  Star,
   MapPin,
   Globe,
+  ArrowRight,
+  Sparkles,
 } from "lucide-react";
 
 export default function Portfolio() {
@@ -23,36 +19,197 @@ export default function Portfolio() {
 
   const projects: ProjectData[] = [
     {
+      id: "teras-senja",
+      title: "Teras Senja Cafe & Resto",
+      category: "fnb",
+      categoryLabel: "Restoran Keluarga & Kafe",
+      tagline: "Sajian Kuliner Hangat, Ruang Acara Nyaman & Pre-Order WhatsApp",
+      description:
+        "Website demo representatif Teras Senja Cafe & Resto. Menghadirkan buku menu digital komplit (Steamboat & Grill, Bancakan Nusantara, Seafood), galeri ruang acara keluarga/meeting privat, alur pre-order hidangan sebelum tiba di lokasi, dan sistem reservasi meja langsung lewat WhatsApp tanpa potongan komisi aplikasi.",
+      badge: "Pre-Order Menu & Reservasi",
+      url: "restoooooo.netlify.app",
+      liveUrl: "https://restoooooo.netlify.app",
+      stats: "Pre-order buku menu hidangan & reservasi meja acara keluarga via WhatsApp",
+      client: "Teras Senja Cafe & Resto",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website restoran & reservasi meja seperti demo Teras Senja Cafe & Resto (restoooooo.netlify.app)",
+      features: [
+        "Buku Menu Digital Lengkap & Pre-Order Hidangan",
+        "Formulir Reservasi Meja & Ruang Acara Keluarga",
+        "Kalkulator Belanja Menu Bebas Komisi Aplikasi",
+        "Panduan Lokasi Google Maps & Info Jam Buka",
+      ],
+    },
+    {
+      id: "klinik-sehat-sentosa",
+      title: "Klinik Pratama Sehat Sentosa",
+      category: "klinik",
+      categoryLabel: "Kesehatan & Klinik Pratama",
+      tagline: "Pelayanan Medis Keluarga & Layanan Siaga 24 Jam",
+      description:
+        "Website profil dan registrasi pasien Klinik Pratama Sehat Sentosa. Dilengkapi direktori dokter jaga, informasi poli umum, gigi & kebidanan, transparansi tarif tindakan medis, serta sistem booking antrean periksa via WhatsApp tanpa antre panjang di ruang tunggu.",
+      badge: "Jadwal Dokter & Antrean WA",
+      url: "klinikkesehatann.netlify.app",
+      liveUrl: "https://klinikkesehatann.netlify.app",
+      stats: "Reservasi jadwal dokter & info layanan poli periksa via WhatsApp",
+      client: "Klinik Pratama Sehat Sentosa",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website klinik kesehatan & antrean dokter seperti demo Sehat Sentosa (klinikkesehatann.netlify.app)",
+      features: [
+        "Direktori Dokter Jaga & Jadwal Praktik Harian",
+        "Booking Antrean Periksa Online via WhatsApp",
+        "Informasi Layanan Poli & Transparansi Biaya",
+        "Petunjuk Rute Darurat & Integrasi Google Maps",
+      ],
+    },
+    {
+      id: "garasi-prima",
+      title: "Garasi Prima Autocare",
+      category: "otomotif",
+      categoryLabel: "Otomotif & Bengkel Mobil",
+      tagline: "Servis Mobil Profesional & Panggilan Darurat Jalan Raya",
+      description:
+        "Website representasi resmi bengkel mobil Garasi Prima Autocare. Menampilkan katalog paket servis berkala (tune up, ganti oli, AC, overhaul), transparansi estimasi biaya suku cadang, dan tombol darurat panggil mekanik mogok jalan raya langsung via WhatsApp.",
+      badge: "Booking Servis & Mekanik Darurat",
+      url: "bengkelmobill.netlify.app",
+      liveUrl: "https://bengkelmobill.netlify.app",
+      stats: "Booking slot servis bengkel & panggil mekanik darurat via WhatsApp",
+      client: "Garasi Prima Autocare",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya ingin membuat website bengkel mobil & booking servis seperti demo Garasi Prima Autocare (bengkelmobill.netlify.app)",
+      features: [
+        "Katalog Paket Servis Berkala & Transparansi Biaya",
+        "Tombol Darurat Panggil Mekanik Siaga ke Lokasi",
+        "Booking Jam Servis Bengkel Tanpa Antre Lama",
+        "Konsultasi Keluhan Mesin & Rekomendasi Suku Cadang",
+      ],
+    },
+    {
+      id: "nusantara-elektronik",
+      title: "Nusantara Elektronik & Perabot",
+      category: "retail",
+      categoryLabel: "Retail & Elektronik Rumah Tangga",
+      tagline: "Pusat Kebutuhan Elektronik Bergaransi Resmi & Perabot Rumah",
+      description:
+        "Website e-katalog Nusantara Elektronik & Perabot. Menampilkan etalase produk elektronik rumah tangga (kulkas, mesin cuci, smart TV, AC) bergaransi resmi, paket perabot isi rumah hemat, dan sistem direct checkout pesanan ke WhatsApp toko tanpa ribet login akun.",
+      badge: "E-Katalog & Cek Promo WA",
+      url: "tokoelektronikk.netlify.app",
+      liveUrl: "https://tokoelektronikk.netlify.app",
+      stats: "Katalog elektronik bergaransi & tanya promo cicilan via WhatsApp",
+      client: "Nusantara Elektronik & Perabot",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya ingin membuat website e-katalog toko elektronik & perabot seperti demo Nusantara Elektronik (tokoelektronikk.netlify.app)",
+      features: [
+        "Katalog Elektronik Bergaransi Resmi & Perabot",
+        "Paket Hemat Isi Rumah Lengkap & Pilihan Varian",
+        "Direct Checkout Format WhatsApp CS Toko",
+        "Pengecekan Area Kirim & Ongkir Armada Toko",
+      ],
+    },
+    {
       id: "roti-kacang",
       title: "Roti Kacang Sari Rasa (UD. Sari Rasa)",
       category: "kuliner",
-      categoryLabel: "Kuliner & Oleh-Oleh Khas Nusantara",
+      categoryLabel: "Kuliner & Oleh-Oleh Khas",
       tagline: "Oleh-Oleh Legendaris Khas Nusantara • Resep Otentik",
       description:
         "Website demo Roti Kacang Sari Rasa Tebing Tinggi (UD. Sari Rasa). Dilengkapi katalog varian & paket oleh-oleh, kalkulator estimasi order cepat, rute lokasi toko Google Maps, dan tombol pemesanan WhatsApp otomatis siap kirim se-Indonesia.",
-      badge: "Katalog & Order WhatsApp",
+      badge: "Katalog & Order WA",
       url: "rotikacang.netlify.app",
       liveUrl: "https://rotikacang.netlify.app",
-      stats: "Katalog interaktif & format chat order WhatsApp langsung",
-      client: "Roti Kacang Sari Rasa",
+      stats: "Katalog interaktif & format checkout WhatsApp langsung",
+      client: "UD. Sari Rasa",
       location: "Tebing Tinggi, Sumatera Utara",
       whatsappMessage:
         "Halo 3Biru, saya tertarik ingin membuat website katalog & order WhatsApp seperti demo Roti Kacang Sari Rasa (rotikacang.netlify.app)",
       features: [
-        "Katalog Varian Rasa & Paket Spesial",
-        "Kalkulator Order Cepat Otomatis",
-        "Direct Checkout ke WhatsApp CS",
-        "Peta Lokasi Google Maps Toko",
+        "Katalog Varian Rasa & Paket Dus Spesial",
+        "Kalkulator Order Cepat Jumlah & Harga",
+        "Direct Checkout Otomatis ke WhatsApp CS",
+        "Peta Lokasi Google Maps Toko Terintegrasi",
+      ],
+    },
+    {
+      id: "toko-oleh-oleh",
+      title: "Sentra Oleh-Oleh Khas Nusantara",
+      category: "kuliner",
+      categoryLabel: "Retail & Sentra Oleh-Oleh",
+      tagline: "Pusat Jajanan, Keripik & Oleh-Oleh Khas Daerah Nusantara",
+      description:
+        "Website e-katalog pusat oleh-oleh khas nusantara. Menampilkan etalase aneka camilan, kue tradisional, keripik khas, paket hampers oleh-oleh, integrasi estimasi kurir ekspedisi, dan pemesanan cepat via WhatsApp.",
+      badge: "E-Katalog & Ekspedisi WA",
+      url: "tokooleholeh.netlify.app",
+      liveUrl: "https://tokooleholeh.netlify.app/",
+      stats: "Pemesanan paket bingkisan & kirim antarkota lewat WhatsApp",
+      client: "Sentra Oleh-Oleh Nusantara",
+      location: "Nusantara, Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website e-katalog oleh-oleh seperti demo Sentra Oleh-Oleh (tokooleholeh.netlify.app)",
+      features: [
+        "Kategori Camilan, Keripik & Oleh-Oleh Lengkap",
+        "Pilihan Paket Dus & Bingkisan Hemat",
+        "Order WhatsApp dengan Rincian Alamat Kirim",
+        "Integrasi Ekspedisi Pengiriman Luar Kota",
+      ],
+    },
+    {
+      id: "toko-bangunan",
+      title: "TB. Mitra Bangunan Sejahtera",
+      category: "bangunan",
+      categoryLabel: "Material & Toko Bangunan",
+      tagline: "Distributor Semen, Besi, Cat, Keramik & Bahan Konstruksi",
+      description:
+        "Website profil & katalog toko bahan bangunan serta alat teknik konstruksi. Menampilkan katalog material terstruktur (semen, baja ringan, keramik, cat), fitur tanya stok & konsultasi volume proyek (RAB), serta permintaan antar armada truk ke lokasi.",
+      badge: "Katalog Material & Armada",
+      url: "tokobangunann.netlify.app",
+      liveUrl: "https://tokobangunann.netlify.app",
+      stats: "Katalog bahan bangunan terstruktur & order armada via WA",
+      client: "TB. Mitra Bangunan Sejahtera",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya ingin membuat website toko bangunan & bahan material seperti demo TB. Mitra Bangunan (tokobangunann.netlify.app)",
+      features: [
+        "Katalog Material Konstruksi & Finishing",
+        "Fitur Cek Ketersediaan Stok & Estimasi RAB",
+        "Form Permintaan Armada Truk Antar ke Proyek",
+        "Tombol Order Cepat WhatsApp Kontraktor & Tukang",
+      ],
+    },
+    {
+      id: "hotel-penginapan",
+      title: "Grand Cendana Hotel & Resort",
+      category: "perhotelan",
+      categoryLabel: "Hotel, Villa & Penginapan",
+      tagline: "Boutique Hotel & Staycation Nyaman Bebas Komisi OTA",
+      description:
+        "Website representatif hotel & penginapan keluarga. Menghadirkan showcase tipe kamar (Superior, Deluxe, Suite), galeri fasilitas (kolam renang, resto sarapan, ruang meeting), cek tanggal reservasi, dan sistem booking kamar langsung ke WhatsApp tanpa potongan komisi OTA.",
+      badge: "Reservasi Kamar Bebas Komisi",
+      url: "hotelpenginapann.netlify.app",
+      liveUrl: "https://hotelpenginapann.netlify.app",
+      stats: "Reservasi tanggal kamar langsung via WA (Hemat komisi OTA)",
+      client: "Grand Cendana Hospitality",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya ingin membuat website hotel & penginapan dengan reservasi WhatsApp langsung seperti demo Grand Cendana (hotelpenginapann.netlify.app)",
+      features: [
+        "Galeri Tipe Kamar, Fasilitas & Tarif Menginap",
+        "Sistem Reservasi Tanggal Check-in/Out via WA",
+        "Bebas Potongan Biaya Komisi Aplikasi Booking",
+        "Panduan Rute Google Maps & Wisata Terdekat",
       ],
     },
     {
       id: "lumina-dental",
       title: "Lumina Dental Care",
       category: "klinik",
-      categoryLabel: "Klinik Dokter Gigi & Medis Modern",
+      categoryLabel: "Klinik Dokter Gigi Spesialis",
       tagline: "Klinik Dokter Gigi Modern, Terpercaya & Nyaman",
       description:
-        "Website demo profil praktek dokter gigi Lumina Dental Care. Menampilkan daftar layanan lengkap (Scaling, Behel, Tambal Gigi, Bleaching), transparansi tarif perawatan medis, jadwal praktek harian, serta sistem booking janji temu dokter via WhatsApp tanpa antre.",
+        "Website profil praktek dokter gigi Lumina Dental Care. Menampilkan daftar layanan lengkap (Scaling, Behel, Tambal Gigi, Bleaching), transparansi tarif perawatan medis, jadwal praktek harian, serta sistem booking janji temu dokter via WhatsApp tanpa antre.",
       badge: "Booking Jadwal Dokter",
       url: "klinikkk.netlify.app",
       liveUrl: "https://klinikkk.netlify.app",
@@ -64,22 +221,22 @@ export default function Portfolio() {
       features: [
         "Sistem Booking Jadwal Praktek via WhatsApp",
         "Estimasi Biaya Perawatan Transparan",
-        "Jadwal Dokter & Jam Operasional",
-        "Petunjuk Arah Rute Google Maps",
+        "Jadwal Dokter & Jam Operasional Harian",
+        "Petunjuk Arah Rute Google Maps Lokasi",
       ],
     },
     {
       id: "arkana-coffee",
       title: "Arkana Coffee & Kitchen",
       category: "fnb",
-      categoryLabel: "Kafe Modern & Ruang Kreatif",
+      categoryLabel: "Kafe & Ruang Kreatif",
       tagline: "Modern Industrial Cafe & Creative Space",
       description:
-        "Website demo representatif Arkana Coffee & Kitchen. Menghadirkan atmosfer ruang ngopi autentik, daftar menu kuliner lezat & kopi pilihan, galeri fasilitas (Wi-Fi kencang, spot colokan), dan formulir reservasi meja langsung lewat WhatsApp.",
-      badge: "F&B & Reservasi Meja",
+        "Website representasi Arkana Coffee & Kitchen. Menghadirkan visual atmosfer ruang ngopi industrial, daftar menu kuliner & racikan kopi pilihan, galeri fasilitas (Wi-Fi kencang, spot colokan), dan formulir reservasi meja langsung lewat WhatsApp.",
+      badge: "Kafe & Reservasi Meja",
       url: "cafeeeeeeeeeeeeee.netlify.app",
       liveUrl: "https://cafeeeeeeeeeeeeee.netlify.app",
-      stats: "Reservasi meja acara dan pesanan menu tanpa biaya komisi",
+      stats: "Reservasi meja acara dan menu tanpa komisi aplikasi pihak ketiga",
       client: "Arkana Coffee & Kitchen",
       location: "Indonesia",
       whatsappMessage:
@@ -98,41 +255,47 @@ export default function Portfolio() {
       ? projects
       : projects.filter((p) => p.category === activeCategory);
 
+  const categories = [
+    { id: "all", label: "Semua Portofolio (10)" },
+    { id: "fnb", label: "Restoran & Kafe (2)" },
+    { id: "kuliner", label: "Oleh-Oleh & Kuliner (2)" },
+    { id: "klinik", label: "Klinik & Kesehatan (2)" },
+    { id: "bangunan", label: "Toko Bangunan (1)" },
+    { id: "otomotif", label: "Bengkel Mobil (1)" },
+    { id: "retail", label: "Toko Elektronik (1)" },
+    { id: "perhotelan", label: "Hotel & Stay (1)" },
+  ];
+
   return (
-    <section id="portofolio" className="py-20 lg:py-28 bg-white relative">
+    <section id="portofolio" className="py-20 lg:py-24 bg-white border-b border-slate-200 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0066FF] text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Portofolio & Live Demo Sistem</span>
+        {/* Section Header - Clean, Human Editorial Style */}
+        <div className="max-w-3xl mb-12 space-y-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0052FF] text-xs font-semibold">
+            <span className="w-2 h-2 rounded-full bg-[#0052FF]" />
+            <span>Koleksi Proyek Fungsional & Live Demo</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B192C] tracking-tight">
-            Koleksi Demo Website Siap Pakai <br className="hidden sm:inline" />
-            <span className="text-[#0066FF]">Untuk Berbagai Kebutuhan Bisnis</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            10 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
           </h2>
 
-          <p className="text-base text-slate-600 leading-relaxed">
-            Klik tombol <strong>'Lihat Live Demo'</strong> pada proyek di bawah untuk mencoba langsung website fungsional yang sudah aktif dan terhubung ke sistem WhatsApp.
+          <p className="text-base text-slate-600 leading-relaxed font-normal">
+            Bukan sekadar gambar mockup grafis. Anda bisa mengklik tombol <strong>'Lihat Demo'</strong> pada proyek di bawah untuk langsung mencoba alur pemesanan produk, katalog interaktif, dan format chat WhatsApp layaknya pembeli sungguhan.
           </p>
 
-          {/* Filter Categories */}
-          <div className="pt-4 flex flex-wrap items-center justify-center gap-2">
-            {[
-              { id: "all", label: "Semua Proyek (3)" },
-              { id: "kuliner", label: "🥜 Roti Kacang Sari Rasa" },
-              { id: "klinik", label: "🦷 Lumina Dental Care" },
-              { id: "fnb", label: "☕ Arkana Coffee & Kitchen" },
-            ].map((cat) => (
+          {/* Filter Categories - Natural, clean pills */}
+          <div className="pt-4 flex flex-wrap items-center gap-2 text-xs font-semibold">
+            {categories.map((cat) => (
               <button
                 key={cat.id}
                 onClick={() => setActiveCategory(cat.id)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${activeCategory === cat.id
-                  ? "bg-[#0B192C] text-white shadow-md"
-                  : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                  }`}
+                className={`px-3.5 py-2 rounded-lg border transition-all ${
+                  activeCategory === cat.id
+                    ? "bg-slate-900 text-white border-slate-900 shadow-xs"
+                    : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100 hover:border-slate-300"
+                }`}
               >
                 {cat.label}
               </button>
@@ -140,103 +303,96 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Projects Grid: 3 Real Projects */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {filteredProjects.map((project) => (
+        {/* Projects Grid: 10 Real Projects */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+          {filteredProjects.map((project, idx) => (
             <div
               key={project.id}
-              className="bg-white rounded-3xl border-2 border-slate-200/90 hover:border-[#0066FF] transition-all duration-300 shadow-sm hover:shadow-xl overflow-hidden flex flex-col justify-between group"
+              className="bg-white rounded-2xl border border-slate-200/90 hover:border-slate-400 shadow-xs hover:shadow-md flex flex-col justify-between transition-all duration-200 group overflow-hidden"
             >
-              {/* Card Top Preview Box */}
-              <div className="p-6 bg-gradient-to-br from-slate-50 to-blue-50/40 border-b border-slate-100 relative overflow-hidden">
-                <div className="flex items-center justify-between gap-3 mb-4">
-                  <span className="px-3 py-1 bg-[#0066FF] text-white font-bold text-xs rounded-full shadow-sm">
+              {/* Card Top Preview Header */}
+              <div className="p-5 bg-slate-50/70 border-b border-slate-200/80">
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <span className="text-xs font-semibold text-[#0052FF]">
+                    {project.categoryLabel}
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-500 bg-white border border-slate-200 px-2 py-0.5 rounded">
+                    #{idx + 1 < 10 ? `0${idx + 1}` : idx + 1}
+                  </span>
+                </div>
+
+                <h3 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug mb-1 group-hover:text-[#0052FF] transition-colors">
+                  {project.title}
+                </h3>
+
+                <p className="text-xs text-slate-500 line-clamp-1 flex items-center gap-1.5 mb-3">
+                  <MapPin className="w-3.5 h-3.5 text-rose-500 shrink-0" />
+                  <span>{project.location}</span>
+                </p>
+
+                {/* Badge & External URL chip */}
+                <div className="flex items-center justify-between gap-2 pt-2 border-t border-slate-200 text-xs">
+                  <span className="px-2.5 py-0.5 bg-blue-50 text-[#0052FF] border border-blue-200 font-semibold text-[11px] rounded-md">
                     {project.badge}
                   </span>
+
                   <a
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs font-mono font-medium text-slate-600 hover:text-[#0066FF] bg-white px-2.5 py-1 rounded-md border border-slate-200 flex items-center gap-1"
+                    className="text-[11px] font-mono text-slate-600 hover:text-[#0052FF] flex items-center gap-1"
                     title="Buka Website"
                   >
-                    <span>Live Demo</span>
-                    <ExternalLink className="w-3 h-3" />
+                    <span>{project.url}</span>
+                    <ExternalLink className="w-3 h-3 text-slate-400" />
                   </a>
-                </div>
-
-                {/* Project Visual Card */}
-                <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-200/80 space-y-3 group-hover:scale-[1.01] transition-transform">
-                  <div className="flex items-start justify-between">
-                    <div>
-                      <span className="text-[11px] font-bold text-[#0066FF] uppercase tracking-wide">
-                        {project.categoryLabel}
-                      </span>
-                      <h3 className="text-lg font-bold text-slate-900 mt-0.5 leading-snug">
-                        {project.title}
-                      </h3>
-                      <p className="text-xs text-slate-500 mt-1 flex items-center gap-1">
-                        <MapPin className="w-3.5 h-3.5 text-rose-500 shrink-0" />
-                        <span>{project.location}</span>
-                      </p>
-                    </div>
-
-                    <div className="w-11 h-11 rounded-xl bg-blue-50 text-[#0066FF] flex items-center justify-center shrink-0 font-bold text-xl">
-                      {project.category === "kuliner" ? "🥜" : project.category === "klinik" ? "🦷" : "☕"}
-                    </div>
-                  </div>
-
-                  {/* Highlights Pill */}
-                  <div className="bg-emerald-50 border border-emerald-100 rounded-xl p-2.5 flex items-center gap-2 text-xs text-emerald-800">
-                    <TrendingUp className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span className="font-medium text-[11px]">{project.stats}</span>
-                  </div>
                 </div>
               </div>
 
-              {/* Card Body & Features */}
-              <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+              {/* Card Body: Description & Features */}
+              <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-5">
                 <div>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
+                  {/* Highlight Stat Pill */}
+                  <div className="mb-4 bg-emerald-50 border border-emerald-200/80 rounded-lg p-2.5 flex items-center gap-2 text-xs text-emerald-900">
+                    <TrendingUp className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <span className="text-xs font-medium leading-snug">{project.stats}</span>
+                  </div>
+
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
                     {project.description}
                   </p>
 
-                  <div className="space-y-2">
-                    <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider">
-                      Fitur Utama yang Disediakan:
-                    </h4>
-                    <div className="space-y-1.5 text-xs text-slate-700">
-                      {project.features.map((feat, fIdx) => (
-                        <div key={fIdx} className="flex items-center gap-2">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#0066FF] shrink-0" />
-                          <span>{feat}</span>
-                        </div>
-                      ))}
+                  <div className="space-y-1.5">
+                    <div className="text-[11px] font-bold text-slate-800 uppercase tracking-wide mb-1.5">
+                      Fitur Utama:
                     </div>
+                    {project.features.map((feat, fIdx) => (
+                      <div key={fIdx} className="flex items-start gap-2 text-xs text-slate-700">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                        <span className="leading-snug">{feat}</span>
+                      </div>
+                    ))}
                   </div>
                 </div>
 
-                {/* Interactive CTA Buttons */}
-                <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center gap-2.5">
-                  {/* Button: Lihat Live Demo */}
+                {/* Bottom Action Buttons */}
+                <div className="pt-4 border-t border-slate-100 flex items-center gap-2">
                   <button
                     onClick={() => setSelectedProject(project)}
-                    className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 bg-[#0B192C] hover:bg-[#0066FF] text-white px-4 py-3 rounded-xl font-bold text-xs sm:text-sm shadow-sm transition-all duration-200 group/btn"
+                    className="flex-1 inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-[#0052FF] text-white px-4 py-2.5 rounded-lg font-semibold text-xs transition-colors shadow-xs"
                   >
-                    <Eye className="w-4 h-4 text-[#00D2FF]" />
+                    <Eye className="w-4 h-4" />
                     <span>Lihat Live Demo</span>
-                    <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform" />
                   </button>
 
-                  {/* Button: Direct External Link */}
                   <a
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 px-3.5 py-3 rounded-xl font-bold text-xs transition-colors"
-                    title="Buka Website Langsung"
+                    className="inline-flex items-center justify-center gap-1 bg-white hover:bg-slate-50 text-slate-700 px-3 py-2.5 rounded-lg font-semibold text-xs border border-slate-200 transition-colors"
+                    title="Buka Website di Tab Baru"
                   >
-                    <Globe className="w-4 h-4 text-slate-600" />
+                    <Globe className="w-3.5 h-3.5 text-slate-500" />
                     <span>Buka Web</span>
                   </a>
                 </div>
@@ -245,25 +401,31 @@ export default function Portfolio() {
           ))}
         </div>
 
-        {/* Bottom Banner */}
-        <div className="mt-12 text-center p-6 rounded-2xl bg-slate-50 border border-slate-200/80 max-w-3xl mx-auto">
-          <p className="text-xs sm:text-sm text-slate-600">
-            Ingin membuat website profesional seperti <strong>Roti Kacang Sari Rasa</strong>, <strong>Lumina Dental Care</strong>, atau <strong>Arkana Coffee & Kitchen</strong>? Konsultasikan ide Anda sekarang di WhatsApp{" "}
-            <a
-              href="https://wa.me/6288276784058?text=Halo%203Biru%2C%20saya%20tertarik%20membuat%20website%20seperti%20portofolio%20kalian"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-bold text-[#0066FF] hover:underline"
-            >
-              0882-7678-4058
-            </a>
-            !
-          </p>
+        {/* Bottom Banner - Natural, honest tone */}
+        <div className="mt-12 p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+          <div className="space-y-1 text-center md:text-left">
+            <div className="font-bold text-slate-900 text-sm">
+              Punya konsep atau bidang usaha yang berbeda dari daftar di atas?
+            </div>
+            <div className="text-slate-600">
+              Tim 3Biru siap merancang alur katalog atau pemesanan kustom yang disesuaikan dengan kebiasaan pelanggan Anda.
+            </div>
+          </div>
+
+          <a
+            href="https://wa.me/6288276784058?text=Halo%203Biru%2C%20saya%20ingin%20konsultasi%20pembuatan%20website%20untuk%20bidang%20usaha%20saya"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-[#0052FF] hover:bg-[#0042D1] text-white px-5 py-2.5 rounded-lg font-semibold transition-colors shrink-0 shadow-xs"
+          >
+            <span>Konsultasi Ide Bisnis Anda</span>
+            <ArrowRight className="w-4 h-4" />
+          </a>
         </div>
 
       </div>
 
-      {/* Render Live Demo Modal with interactive iframe */}
+      {/* Render Live Demo Modal */}
       <LiveDemoModal
         project={selectedProject}
         onClose={() => setSelectedProject(null)}

@@ -8,14 +8,7 @@ import {
   Smartphone,
   Laptop,
   CheckCircle,
-  ShoppingBag,
-  Calendar,
-  Clock,
-  User,
   MapPin,
-  Star,
-  ChevronRight,
-  ShieldCheck,
   Globe,
   RefreshCw,
 } from "lucide-react";
@@ -23,7 +16,7 @@ import {
 export interface ProjectData {
   id: string;
   title: string;
-  category: "kuliner" | "klinik" | "fnb";
+  category: "kuliner" | "klinik" | "fnb" | "bangunan" | "perhotelan" | "otomotif" | "retail";
   categoryLabel: string;
   tagline: string;
   description: string;
@@ -49,16 +42,16 @@ export default function LiveDemoModal({ project, onClose }: LiveDemoModalProps) 
   if (!project) return null;
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 md:p-6 animate-in fade-in duration-200">
-      <div className="bg-white w-full max-w-6xl rounded-3xl shadow-2xl overflow-hidden border border-slate-200 flex flex-col max-h-[94vh]">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-900/80 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4 md:p-6 animate-in fade-in duration-150">
+      <div className="bg-white w-full max-w-6xl rounded-2xl border border-slate-200 shadow-2xl flex flex-col max-h-[94vh] overflow-hidden">
         
-        {/* Modal Top Control Bar */}
-        <div className="bg-[#0B192C] text-white px-4 sm:px-6 py-3.5 flex items-center justify-between border-b border-slate-800 shrink-0">
+        {/* Modal Top Bar - Clean Browser Window Style */}
+        <div className="bg-[#0B1528] text-white px-4 sm:px-6 py-3 flex items-center justify-between border-b border-slate-800 shrink-0">
           <div className="flex items-center gap-3">
-            <span className="flex gap-1.5">
-              <span className="w-3 h-3 rounded-full bg-red-500/80 inline-block" />
-              <span className="w-3 h-3 rounded-full bg-amber-500/80 inline-block" />
-              <span className="w-3 h-3 rounded-full bg-emerald-500/80 inline-block" />
+            <span className="flex gap-1.5 items-center">
+              <span className="w-3 h-3 rounded-full bg-rose-500 inline-block" />
+              <span className="w-3 h-3 rounded-full bg-amber-500 inline-block" />
+              <span className="w-3 h-3 rounded-full bg-emerald-500 inline-block" />
             </span>
 
             {/* Live URL Pill */}
@@ -66,40 +59,40 @@ export default function LiveDemoModal({ project, onClose }: LiveDemoModalProps) 
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs font-mono text-cyan-300 bg-slate-800/90 hover:bg-slate-700/90 px-3 py-1 rounded-full border border-slate-700 flex items-center gap-1.5 transition-colors"
-              title="Buka Website Asli di Tab Baru"
+              className="text-xs text-slate-200 bg-slate-800/90 hover:bg-[#0052FF] hover:text-white px-3 py-1 rounded-full border border-slate-700 flex items-center gap-1.5 transition-colors font-mono"
+              title="Buka Website di Tab Baru"
             >
-              <Globe className="w-3.5 h-3.5 text-cyan-400" />
+              <Globe className="w-3.5 h-3.5 text-blue-400" />
               <span className="truncate max-w-[200px] sm:max-w-[320px]">{project.url}</span>
               <ExternalLink className="w-3 h-3 text-slate-400" />
             </a>
 
-            <span className="hidden md:inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#0066FF] text-white">
+            <span className="hidden md:inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#0052FF] text-white">
               {project.badge}
             </span>
           </div>
 
-          {/* Controls: Device switcher, Refresh, External Link, Close */}
+          {/* Controls: Device switcher, Refresh, Tab Baru, Close */}
           <div className="flex items-center gap-2 sm:gap-3">
             {/* Desktop / Mobile Switcher */}
-            <div className="hidden sm:flex items-center bg-slate-800 rounded-lg p-1 border border-slate-700">
+            <div className="hidden sm:flex items-center bg-slate-800 rounded-lg border border-slate-700 p-0.5">
               <button
                 onClick={() => setDeviceView("desktop")}
-                className={`p-1.5 px-2.5 rounded-md text-xs font-medium flex items-center gap-1.5 transition-colors ${
+                className={`p-1.5 px-2.5 text-xs font-semibold rounded-md flex items-center gap-1.5 transition-colors ${
                   deviceView === "desktop"
-                    ? "bg-[#0066FF] text-white"
+                    ? "bg-[#0052FF] text-white"
                     : "text-slate-400 hover:text-white"
                 }`}
-                title="Tampilan Layar Penuh"
+                title="Tampilan Desktop"
               >
                 <Laptop className="w-3.5 h-3.5" />
                 <span>Desktop</span>
               </button>
               <button
                 onClick={() => setDeviceView("mobile")}
-                className={`p-1.5 px-2.5 rounded-md text-xs font-medium flex items-center gap-1.5 transition-colors ${
+                className={`p-1.5 px-2.5 text-xs font-semibold rounded-md flex items-center gap-1.5 transition-colors ${
                   deviceView === "mobile"
-                    ? "bg-[#0066FF] text-white"
+                    ? "bg-[#0052FF] text-white"
                     : "text-slate-400 hover:text-white"
                 }`}
                 title="Tampilan HP / Mobile"
@@ -123,7 +116,7 @@ export default function LiveDemoModal({ project, onClose }: LiveDemoModalProps) 
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden lg:inline-flex items-center gap-1.5 text-xs font-bold bg-[#0066FF] hover:bg-blue-600 text-white px-3 py-1.5 rounded-lg transition-colors"
+              className="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-white px-3 py-1.5 rounded-lg border border-slate-700 transition-colors"
             >
               <ExternalLink className="w-3.5 h-3.5" />
               <span>Buka di Tab Baru</span>
@@ -132,7 +125,7 @@ export default function LiveDemoModal({ project, onClose }: LiveDemoModalProps) 
             {/* Close Button */}
             <button
               onClick={onClose}
-              className="p-1.5 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors ml-1"
+              className="p-1.5 text-slate-400 hover:text-white hover:bg-rose-600 rounded-lg transition-colors ml-1"
               aria-label="Tutup Pratinjau"
             >
               <X className="w-5 h-5" />
@@ -143,83 +136,70 @@ export default function LiveDemoModal({ project, onClose }: LiveDemoModalProps) 
         {/* Modal Info Sub-header */}
         <div className="bg-slate-50 px-4 sm:px-6 py-2.5 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex items-center gap-2">
-            <span className="font-extrabold text-slate-900">{project.title}</span>
-            <span className="text-slate-400">•</span>
-            <span className="text-slate-600 flex items-center gap-1">
+            <span className="font-semibold text-[#0052FF]">
+              {project.categoryLabel}
+            </span>
+            <span className="text-slate-300">•</span>
+            <span className="font-bold text-slate-900">{project.title}</span>
+            <span className="text-slate-300">•</span>
+            <span className="text-slate-600 flex items-center gap-1 text-[11px]">
               <MapPin className="w-3.5 h-3.5 text-rose-500" />
               <span>{project.location}</span>
             </span>
           </div>
 
-          <div className="flex items-center gap-2 text-slate-600">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span className="font-medium text-[11px] sm:text-xs">
-              Live Demo Aktif • Karya Asli 3Biru Digital Studio
-            </span>
+          <div className="text-[11px] font-medium text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full flex items-center gap-1.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+            <span>{project.stats}</span>
           </div>
         </div>
 
-        {/* Modal Body: Real Live Website embedded in Frame */}
-        <div className="overflow-y-auto p-3 sm:p-5 bg-slate-100 flex-1 flex flex-col items-center justify-center min-h-[500px]">
+        {/* Iframe Screen Container */}
+        <div className="flex-1 bg-slate-900/90 p-2 sm:p-4 flex items-center justify-center overflow-auto min-h-[460px]">
           <div
-            className={`w-full transition-all duration-300 flex-1 flex flex-col ${
+            className={`transition-all duration-300 bg-white shadow-xl overflow-hidden ${
               deviceView === "mobile"
-                ? "max-w-[390px] rounded-[36px] border-[10px] border-slate-900 shadow-2xl overflow-hidden bg-white min-h-[680px]"
-                : "rounded-2xl border border-slate-200 shadow-md bg-white overflow-hidden min-h-[580px]"
+                ? "w-[390px] h-[720px] max-h-[78vh] rounded-[28px] border-4 border-slate-800 shadow-2xl"
+                : "w-full h-full min-h-[520px] rounded-lg border border-slate-700"
             }`}
           >
-            {deviceView === "mobile" && (
-              <div className="h-6 bg-slate-900 flex items-center justify-center shrink-0">
-                <span className="w-20 h-3 bg-slate-800 rounded-full inline-block" />
-              </div>
-            )}
-
-            {/* Embedded Live Web Application */}
             <iframe
               key={iframeKey}
               src={project.liveUrl}
-              title={project.title}
-              className="w-full flex-1 border-0 min-h-[520px] bg-white"
-              loading="eager"
-              allow="camera; microphone; geolocation"
+              title={`Live Preview - ${project.title}`}
+              className="w-full h-full border-0 bg-white"
+              sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
             />
           </div>
         </div>
 
-        {/* Modal Footer */}
-        <div className="p-4 sm:p-5 bg-white border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
-          <div className="text-xs text-slate-600 text-center sm:text-left">
-            Studi Kasus: <strong className="text-slate-900">{project.title}</strong>
-            <span className="block sm:inline sm:ml-2 text-slate-500 text-[11px]">
-              • {project.stats}
-            </span>
-          </div>
+        {/* Modal Bottom Action Bar */}
+        <div className="bg-white px-4 sm:px-6 py-3 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
+          <p className="text-xs text-slate-600">
+            Ingin membuat website fungsional seperti <strong>{project.title}</strong> untuk bisnis Anda?
+          </p>
 
-          <div className="flex items-center gap-2.5 w-full sm:w-auto">
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 sm:flex-none px-4 py-2.5 border border-slate-200 hover:bg-slate-50 rounded-xl text-xs font-bold text-slate-700 flex items-center justify-center gap-1.5 transition-colors"
-            >
-              <ExternalLink className="w-3.5 h-3.5 text-slate-500" />
-              <span>Buka Web Asli</span>
-            </a>
-
+          <div className="flex items-center gap-2 w-full sm:w-auto">
             <a
               href={`https://wa.me/6288276784058?text=${encodeURIComponent(
                 project.whatsappMessage
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 sm:flex-none px-5 py-2.5 bg-[#0066FF] hover:bg-blue-700 text-white rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 shadow-md transition-all active:scale-95"
+              className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 bg-[#0052FF] hover:bg-[#0042D1] text-white px-4 py-2 rounded-lg text-xs font-semibold shadow-xs transition-colors"
             >
               <MessageCircle className="w-4 h-4" />
-              <span>Buat Website Seperti Ini</span>
+              <span>Tanya Pembuatan Website Serupa</span>
             </a>
+
+            <button
+              onClick={onClose}
+              className="px-3.5 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors border border-slate-200"
+            >
+              Tutup
+            </button>
           </div>
         </div>
-
       </div>
     </div>
   );

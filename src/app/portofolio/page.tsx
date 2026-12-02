@@ -1,13 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Portfolio from "@/components/Portfolio";
 import CtaBanner from "@/components/CtaBanner";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
-import BrandGuideModal from "@/components/BrandGuideModal";
 import {
   Sparkles,
   ExternalLink,
@@ -21,94 +20,95 @@ import {
 } from "lucide-react";
 
 export default function PortofolioPage() {
-  const [isBrandModalOpen, setIsBrandModalOpen] = useState(false);
-
   return (
-    <main className="min-h-screen flex flex-col bg-white text-[#0B192C]">
+    <main className="min-h-screen flex flex-col bg-white text-[#070F1E]">
       {/* Sticky Header */}
-      <Navbar onOpenBrandModal={() => setIsBrandModalOpen(true)} />
+      <Navbar />
 
       {/* Page Header / Breadcrumb Hero */}
-      <section className="pt-10 pb-14 bg-gradient-to-b from-slate-50 via-blue-50/30 to-white border-b border-slate-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <section className="pt-10 pb-14 bg-[#F8FAFC] border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           {/* Breadcrumb */}
-          <div className="inline-flex items-center gap-2 text-xs text-slate-500 font-medium">
-            <Link href="/" className="hover:text-[#0066FF] transition-colors">
-              Beranda
+          <div className="inline-flex items-center gap-2 text-xs font-mono text-slate-600 font-bold">
+            <Link href="/" className="hover:text-[#0047FF] transition-colors">
+              BERANDA
             </Link>
             <span>/</span>
-            <span className="text-[#0066FF] font-bold">Portofolio</span>
+            <span className="text-[#0047FF]">PORTOFOLIO</span>
           </div>
 
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-100 text-[#0066FF] text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Contoh Desain & Demo Sistem Siap Pakai</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-slate-300 text-[#070F1E] font-mono text-xs font-bold uppercase tracking-wider rounded-full">
+            <span className="w-2 h-2 bg-[#0047FF] rounded-full inline-block" />
+            <span>KATALOG SHOWCASE // 10 LIVE DEMO AKTIF</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#0B192C] tracking-tight max-w-4xl mx-auto">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#070F1E] tracking-tight max-w-4xl leading-[1.15]">
             Portofolio Website Bisnis & <br />
-            <span className="text-[#0066FF]">Sistem WhatsApp Otomatis</span>
+            <span className="text-[#0047FF]">Sistem Order WhatsApp Siap Pakai</span>
           </h1>
 
-          <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Eksplorasi contoh website live siap pakai untuk bisnis oleh-oleh kuliner, klinik kesehatan, dan kafe modern. Klik tombol <strong>'Lihat Live Demo'</strong> untuk menguji alur pemesanan dan booking interaktif.
+          <p className="text-sm sm:text-base text-slate-700 max-w-3xl leading-relaxed font-normal">
+            Eksplorasi 10 contoh website fungsional untuk aneka sektor: klinik kesehatan 24 jam, bengkel mobil & servis darurat, toko elektronik rumah tangga, restoran keluarga, kafe modern, toko oleh-oleh, toko bahan bangunan, hotel penginapan, dan dental care. Klik tombol <strong>'Lihat Live Demo'</strong> untuk mencoba langsung sistem pemesanan interaktif.
           </p>
         </div>
       </section>
 
-      {/* Main Portfolio Showcase with Live Demos */}
+      {/* Main Portfolio Showcase with 10 Live Demos */}
       <Portfolio />
 
       {/* 4-Step Process Section */}
-      <section className="py-20 bg-slate-50 border-t border-slate-200">
+      <section className="py-20 bg-[#F8FAFC] border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-            <span className="text-xs font-bold text-[#0066FF] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
-              Alur Kerja Profesional
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0B192C]">
+          <div className="max-w-3xl mb-14 space-y-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-slate-300 text-[#070F1E] font-mono text-xs font-bold tracking-wider uppercase rounded-full">
+              <span className="w-2 h-2 bg-[#0047FF] rounded-full inline-block" />
+              <span>ALUR PENGERJAAN</span>
+            </div>
+
+            <h2 className="text-3xl sm:text-4xl font-black text-[#070F1E] tracking-tight leading-[1.15]">
               Bagaimana 3Biru Membangun Website Anda?
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600">
-              4 langkah praktis dari diskusi ide hingga website bisnis online siap menerima pesanan.
+
+            <p className="text-sm sm:text-base text-slate-700 font-normal">
+              4 langkah praktis terstruktur dari pengumpulan materi hingga website bisnis online siap menerima pesanan.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 font-mono">
             {[
               {
                 step: "01",
-                title: "Konsultasi & Pengumpulan Materi",
-                desc: "Diskusi kebutuhan bisnis, pemilihan nama domain, serta pengumpulan foto produk dan daftar harga yang dipandu tim 3Biru.",
+                title: "KONSULTASI & MATERI",
+                desc: "Diskusi kebutuhan bisnis, pemilihan nama domain resmi, serta pengumpulan foto produk dan daftar harga yang dipandu langsung tim 3Biru.",
               },
               {
                 step: "02",
-                title: "Desain Kustom & Penataan Navigasi",
-                desc: "Pembuatan antarmuka modern yang cepat, elegan, dan dirancang khusus memudahkan calon pembeli menekan tombol beli.",
+                title: "DESAIN & STRUKTUR",
+                desc: "Pembuatan antarmuka visual modern yang cepat, elegan, dan dirancang khusus mempermudah pengunjung menekan tombol checkout.",
               },
               {
                 step: "03",
-                title: "Integrasi WhatsApp & Google SEO",
-                desc: "Pemasangan sistem format order/booking otomatis ke nomor WhatsApp bisnis Anda serta pendaftaran ke Google Search & Maps.",
+                title: "INTEGRASI SISTEM",
+                desc: "Pemasangan generator chat otomatis ke nomor WhatsApp bisnis Anda serta pendaftaran sitemap ke Google Search & Maps lokasi.",
               },
               {
                 step: "04",
-                title: "Peluncuran Resmi & Garansi",
-                desc: "Website online aktif di domain resmi, video panduan penggunaan dikirimkan, dan garansi pemeliharaan teknis aktif.",
+                title: "RILIS & PENDAMPINGAN",
+                desc: "Website resmi live di domain pilihan, video panduan dikirimkan ke Anda, dan garansi pemeliharaan teknis aktif.",
               },
             ].map((st, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-2xl p-6 border border-slate-200 shadow-2xs relative flex flex-col justify-between"
+                className="bg-white p-6 border border-slate-200 rounded-xl shadow-sm hover:shadow-md hover:border-[#0047FF] flex flex-col justify-between transition-all"
               >
                 <div>
-                  <div className="text-3xl font-black text-[#0066FF] mb-3">
+                  <div className="text-2xl font-black text-[#0047FF] mb-3">
                     {st.step}
                   </div>
-                  <h3 className="font-bold text-sm text-slate-900 mb-2">
+                  <h3 className="font-sans font-bold text-sm text-[#070F1E] mb-2 leading-tight">
                     {st.title}
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="font-sans text-xs text-slate-600 leading-relaxed font-normal">
                     {st.desc}
                   </p>
                 </div>
@@ -122,16 +122,10 @@ export default function PortofolioPage() {
       <CtaBanner />
 
       {/* Footer */}
-      <Footer onOpenBrandModal={() => setIsBrandModalOpen(true)} />
+      <Footer />
 
       {/* Floating WhatsApp */}
       <FloatingWhatsApp />
-
-      {/* Brand Guide Modal */}
-      <BrandGuideModal
-        isOpen={isBrandModalOpen}
-        onClose={() => setIsBrandModalOpen(false)}
-      />
     </main>
   );
 }
