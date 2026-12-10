@@ -39,7 +39,7 @@ export default function PortofolioPage() {
 
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-slate-300 text-[#070F1E] font-mono text-xs font-bold uppercase tracking-wider rounded-full">
             <span className="w-2 h-2 bg-[#0047FF] rounded-full inline-block" />
-            <span>KATALOG SHOWCASE // 10 LIVE DEMO AKTIF</span>
+            <span>KATALOG SHOWCASE • 13 LIVE DEMO AKTIF</span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#070F1E] tracking-tight max-w-4xl leading-[1.15]">
@@ -48,12 +48,12 @@ export default function PortofolioPage() {
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-3xl leading-relaxed font-normal">
-            Eksplorasi 10 contoh website fungsional untuk aneka sektor: klinik kesehatan 24 jam, bengkel mobil & servis darurat, toko elektronik rumah tangga, restoran keluarga, kafe modern, toko oleh-oleh, toko bahan bangunan, hotel penginapan, dan dental care. Klik tombol <strong>'Lihat Live Demo'</strong> untuk mencoba langsung sistem pemesanan interaktif.
+            Eksplorasi 13 contoh website fungsional untuk aneka sektor: service AC & home service, rental mobil & travel, properti & simulasi KPR, klinik kesehatan 24 jam, bengkel mobil, toko elektronik rumah tangga, restoran keluarga, kafe modern, toko oleh-oleh, toko bahan bangunan, hotel penginapan, dan dental care. Klik tombol <strong>'Lihat Live Demo'</strong> untuk mencoba langsung sistem pemesanan interaktif.
           </p>
         </div>
       </section>
 
-      {/* Main Portfolio Showcase with 10 Live Demos */}
+      {/* Main Portfolio Showcase with 13 Live Demos */}
       <Portfolio />
 
       {/* 4-Step Process Section */}

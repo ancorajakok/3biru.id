@@ -68,7 +68,7 @@ export default function Footer() {
               <li>
                 <Link href="/portofolio" className="hover:text-white transition-colors flex items-center gap-2">
                   <span className="text-[#0047FF]">›</span>
-                  <span>Portofolio & Live Demo (10 Proyek)</span>
+                  <span>Portofolio & Live Demo (13 Proyek)</span>
                 </Link>
               </li>
               <li>

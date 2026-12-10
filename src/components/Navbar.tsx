@@ -22,7 +22,7 @@ export default function Navbar() {
   const navLinks = [
     { name: "Beranda", href: "/" },
     { name: "Paket & Harga", href: "/paket" },
-    { name: "Portofolio (10 Demo)", href: "/portofolio" },
+    { name: "Portofolio (13 Demo)", href: "/portofolio" },
     { name: "Blog & Wawasan", href: "/blog" },
   ];
 

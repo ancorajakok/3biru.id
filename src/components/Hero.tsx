@@ -93,7 +93,7 @@ export default function Hero({
                 className="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-slate-800 px-6 py-3.5 rounded-xl font-semibold text-sm sm:text-base border border-slate-300 hover:border-slate-400 shadow-xs transition-all"
               >
                 <Eye className="w-5 h-5 text-slate-500" />
-                <span>Coba 10 Live Demo</span>
+                <span>Coba 13 Live Demo</span>
               </Link>
             </div>
 

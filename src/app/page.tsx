@@ -35,7 +35,7 @@ export default function Home() {
       {/* Layanan Inti: Website Bisnis, Katalog Produk Online, Sistem Booking WhatsApp */}
       <ServicesOverview />
 
-      {/* 3. Portofolio Karya: 10 Proyek Fungsional Siap Uji Coba */}
+      {/* 3. Portofolio Karya: 13 Proyek Fungsional Siap Uji Coba */}
       <div className="relative">
         <Portfolio />
         {/* Banner Link to Full Portfolio Page */}
@@ -44,7 +44,7 @@ export default function Home() {
             href="/portofolio"
             className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#070F1E] hover:bg-[#0047FF] text-white rounded-xl text-xs sm:text-sm font-bold transition-all shadow-sm group"
           >
-            <span>BUKA HALAMAN PORTOFOLIO LENGKAP (10 DEMO)</span>
+            <span>BUKA HALAMAN PORTOFOLIO LENGKAP (13 DEMO)</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>

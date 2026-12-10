@@ -19,6 +19,75 @@ export default function Portfolio() {
 
   const projects: ProjectData[] = [
     {
+      id: "sejukprima-teknik",
+      title: "SejukPrima Teknik (Service AC & Home Service)",
+      category: "jasa",
+      categoryLabel: "Jasa Service AC & Home Service",
+      tagline: "Spesialis Cuci AC, Isi Freon & Perbaikan Bergaransi 30 Hari",
+      description:
+        "Website layanan jasa SejukPrima Teknik untuk cuci AC, tambah & isi ulang freon R32/R410A, bongkar pasang, dan perbaikan AC rumah maupun kantor. Dilengkapi kalkulator estimasi harga transparan, indikator ketersediaan slot teknisi harian (Pagi/Siang/Sore), garansi 30 hari, serta order cepat ke WhatsApp.",
+      badge: "Kalkulator Harga & Slot Teknisi",
+      url: "serviceacdanhomeservice.netlify.app",
+      liveUrl: "https://serviceacdanhomeservice.netlify.app/",
+      stats: "Booking jadwal teknisi harian & kalkulator estimasi biaya via WA",
+      client: "SejukPrima Teknik",
+      location: "Medan, Sumatera Utara",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website jasa service AC & home service seperti demo SejukPrima Teknik (serviceacdanhomeservice.netlify.app)",
+      features: [
+        "Kalkulator Estimasi Biaya Cuci & Servis AC Transparan",
+        "Pemilih Slot Jadwal Teknisi Real-Time (Pagi/Siang/Sore)",
+        "Informasi Garansi 30 Hari & Cakupan Area Layanan",
+        "Formulir Panggil Teknisi Otomatis ke WhatsApp",
+      ],
+    },
+    {
+      id: "lajuprima-rent-travel",
+      title: "LajuPrima Rent & Travel",
+      category: "travel",
+      categoryLabel: "Rental Mobil & Antar-Jemput Bandara",
+      tagline: "Sewa Mobil Lepas Kunci, +Sopir & Antar-Jemput Bandara 24 Jam",
+      description:
+        "Website resmi LajuPrima Rent & Travel untuk sewa mobil harian (lepas kunci, mobil + sopir, atau all-in + BBM), antar-jemput Bandara Kualanamu (KNO), hingga wisata Danau Toba & Berastagi. Dilengkapi kalkulator durasi & tarif sewa cepat, katalog 42+ unit armada tahun muda, serta booking instan lewat WhatsApp.",
+      badge: "Kalkulator Sewa & Cek Armada",
+      url: "rentalmobildantravel.netlify.app",
+      liveUrl: "https://rentalmobildantravel.netlify.app/",
+      stats: "Hitung tarif sewa otomatis & booking antar-jemput bandara via WA",
+      client: "LajuPrima Rent & Travel",
+      location: "Medan & Bandara Kualanamu (KNO)",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website rental mobil & travel seperti demo LajuPrima Rent & Travel (rentalmobildantravel.netlify.app)",
+      features: [
+        "Kalkulator Tarif Sewa (Lepas Kunci / +Sopir / All-In BBM)",
+        "Katalog Armada Tahun Muda & Cek Ketersediaan Unit",
+        "Panduan Rute & Estimasi Waktu Bandara hingga Wisata",
+        "Dukungan Invoice Dinas Resmi & Booking Cepat WhatsApp",
+      ],
+    },
+    {
+      id: "graha-cendana-residence",
+      title: "Graha Cendana Residence (Properti & KPR)",
+      category: "properti",
+      categoryLabel: "Properti, Perumahan & Simulasi KPR",
+      tagline: "Hunian Modern Tropis SHM Pecah & Simulasi Cicilan KPR",
+      description:
+        "Website pemasaran properti & perumahan Graha Cendana Residence. Menampilkan katalog tipe hunian 1 & 2 lantai beserta denah arsitektural, status legalitas SHM & PBG/IMB, kalkulator simulasi cicilan KPR (Konvensional & Syariah), unduh e-brosur, serta formulir jadwalkan survei lokasi langsung ke WhatsApp marketing.",
+      badge: "Simulasi KPR & Jadwal Survei",
+      url: "propertiataukpr.netlify.app",
+      liveUrl: "https://propertiataukpr.netlify.app/",
+      stats: "Simulasi cicilan KPR interaktif, e-brosur & jadwal survei via WA",
+      client: "Graha Cendana Residence",
+      location: "Medan Johor – Ringroad, Sumatera Utara",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website properti & simulasi KPR seperti demo Graha Cendana Residence (propertiataukpr.netlify.app)",
+      features: [
+        "Katalog Tipe Unit 1 & 2 Lantai Lengkap Denah & Spek",
+        "Kalkulator Simulasi Cicilan KPR Konvensional & Syariah",
+        "Verifikasi Legalitas SHM Pecah, PBG/IMB & Info Fasilitas",
+        "Unduh E-Brosur & Jadwalkan Survei Lokasi via WhatsApp",
+      ],
+    },
+    {
       id: "teras-senja",
       title: "Teras Senja Cafe & Resto",
       category: "fnb",
@@ -256,7 +325,10 @@ export default function Portfolio() {
       : projects.filter((p) => p.category === activeCategory);
 
   const categories = [
-    { id: "all", label: "Semua Portofolio (10)" },
+    { id: "all", label: "Semua Portofolio (13)" },
+    { id: "jasa", label: "Service AC & Home Service (1)" },
+    { id: "travel", label: "Rental Mobil & Travel (1)" },
+    { id: "properti", label: "Properti & KPR (1)" },
     { id: "fnb", label: "Restoran & Kafe (2)" },
     { id: "kuliner", label: "Oleh-Oleh & Kuliner (2)" },
     { id: "klinik", label: "Klinik & Kesehatan (2)" },
@@ -278,7 +350,7 @@ export default function Portfolio() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            10 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
+            13 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
           </h2>
 
           <p className="text-base text-slate-600 leading-relaxed font-normal">
@@ -303,7 +375,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Projects Grid: 10 Real Projects */}
+        {/* Projects Grid: 13 Real Projects */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredProjects.map((project, idx) => (
             <div

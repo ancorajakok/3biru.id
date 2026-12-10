@@ -16,7 +16,17 @@ import {
 export interface ProjectData {
   id: string;
   title: string;
-  category: "kuliner" | "klinik" | "fnb" | "bangunan" | "perhotelan" | "otomotif" | "retail";
+  category:
+    | "kuliner"
+    | "klinik"
+    | "fnb"
+    | "bangunan"
+    | "perhotelan"
+    | "otomotif"
+    | "retail"
+    | "jasa"
+    | "travel"
+    | "properti";
   categoryLabel: string;
   tagline: string;
   description: string;
