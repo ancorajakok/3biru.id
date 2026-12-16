@@ -19,6 +19,75 @@ export default function Portfolio() {
 
   const projects: ProjectData[] = [
     {
+      id: "bening-express-laundry",
+      title: "Bening Express Laundry",
+      category: "jasa",
+      categoryLabel: "Laundry Express & Antar-Jemput",
+      tagline: "Cuci Higienis, Wangi Tahan Lama & Gratis Antar-Jemput",
+      description:
+        "Website layanan Bening Express Laundry untuk cuci kiloan reguler/express, cuci satuan (bedcover, boneka, sepatu fast & deep clean), dan setrika uap. Dilengkapi kalkulator estimasi biaya otomatis, pilihan aroma parfum, jadwal kurir jemput bertimbangan digital, garansi cuci ulang 24 jam, serta order langsung via WhatsApp.",
+      badge: "Kalkulator Laundry & Jemput WA",
+      url: "laundryyyyy.netlify.app",
+      liveUrl: "https://laundryyyyy.netlify.app",
+      stats: "Hitung estimasi kiloan/satuan & jadwalkan kurir jemput via WA",
+      client: "Bening Express Laundry",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website laundry express & antar-jemput seperti demo Bening Express Laundry (laundryyyyy.netlify.app)",
+      features: [
+        "Kalkulator Estimasi Biaya Cuci Kiloan, Satuan & Sepatu",
+        "Formulir Jadwal Kurir Antar-Jemput & Pilihan Aroma Parfum",
+        "Standar Transparan Timbangan Digital & Garansi Cuci Ulang 24 Jam",
+        "Order Otomatis Format Rapi Langsung ke WhatsApp Admin",
+      ],
+    },
+    {
+      id: "rupa-barber-salon",
+      title: "Rupa Barber & Beauty Studio",
+      category: "beauty",
+      categoryLabel: "Barbershop & Beauty Salon",
+      tagline: "Booking Jadwal & Stylist Pilihan Tanpa Antre Panjang",
+      description:
+        "Website profil dan reservasi Rupa Barber & Beauty Studio untuk layanan grooming pria (signature haircut, hot towel, hair perm) serta hair salon wanita (layer cut, balayage coloring, keratin, hair spa). Dilengkapi katalog layanan beserta estimasi durasi dan tarif transparan, pemilih kapster/stylist favorit, serta booking kursi 24 jam via WhatsApp.",
+      badge: "Booking Kursi & Pilih Stylist",
+      url: "barbersalonnn.netlify.app",
+      liveUrl: "https://barbersalonnn.netlify.app",
+      stats: "Kunci jadwal kapster/stylist & cek durasi perawatan via WA",
+      client: "Rupa Barber & Beauty Studio",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website barbershop & salon dengan booking stylist seperti demo Rupa Barber & Beauty Studio (barbersalonnn.netlify.app)",
+      features: [
+        "Katalog Layanan Barbershop Pria & Hair Salon Wanita",
+        "Pemilih Kapster / Stylist Favorit & Estimasi Durasi",
+        "Transparansi Daftar Harga Sebelum Datang ke Studio",
+        "Booking Jadwal Kursi Online 24 Jam via WhatsApp",
+      ],
+    },
+    {
+      id: "sora-florist-gift",
+      title: "Sora Florist & Gift Studio",
+      category: "florist",
+      categoryLabel: "Florist, Buket Bunga & Hampers",
+      tagline: "Rangkaian Buket, Hampers & Kado Spesial Same-Day Delivery",
+      description:
+        "Website e-katalog Sora Florist & Gift Studio untuk pemesanan buket bunga segar & artificial, buket wisuda, snack & money bouquet, bloom box, hingga hampers & papan ucapan. Dilengkapi opsi custom warna wrapping, tulis kartu ucapan cetak gratis, konfirmasi foto hasil jadi sebelum kirim, dan checkout cepat via WhatsApp.",
+      badge: "Custom Buket & Same-Day WA",
+      url: "floristtt.netlify.app",
+      liveUrl: "https://floristtt.netlify.app",
+      stats: "Custom rangkaian buket, kartu ucapan & konfirmasi foto via WA",
+      client: "Sora Florist & Gift Studio",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website florist, buket & hampers seperti demo Sora Florist & Gift Studio (floristtt.netlify.app)",
+      features: [
+        "Katalog Buket Bunga Segar, Wisuda, Money Bouquet & Hampers",
+        "Formulir Custom Warna Wrapping & Kartu Ucapan Cetak Gratis",
+        "Layanan Same-Day Delivery & Konfirmasi Foto Sebelum Kirim",
+        "Format Order Lengkap Alamat Penerima Langsung ke WhatsApp",
+      ],
+    },
+    {
       id: "sejukprima-teknik",
       title: "SejukPrima Teknik (Service AC & Home Service)",
       category: "jasa",
@@ -325,8 +394,10 @@ export default function Portfolio() {
       : projects.filter((p) => p.category === activeCategory);
 
   const categories = [
-    { id: "all", label: "Semua Portofolio (13)" },
-    { id: "jasa", label: "Service AC & Home Service (1)" },
+    { id: "all", label: "Semua Portofolio (16)" },
+    { id: "jasa", label: "Jasa & Home Service (2)" },
+    { id: "beauty", label: "Barber & Salon (1)" },
+    { id: "florist", label: "Florist & Gift (1)" },
     { id: "travel", label: "Rental Mobil & Travel (1)" },
     { id: "properti", label: "Properti & KPR (1)" },
     { id: "fnb", label: "Restoran & Kafe (2)" },
@@ -350,7 +421,7 @@ export default function Portfolio() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            13 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
+            16 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
           </h2>
 
           <p className="text-base text-slate-600 leading-relaxed font-normal">
@@ -375,7 +446,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Projects Grid: 13 Real Projects */}
+        {/* Projects Grid: 16 Real Projects */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredProjects.map((project, idx) => (
             <div

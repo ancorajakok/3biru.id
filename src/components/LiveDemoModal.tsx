@@ -26,7 +26,9 @@ export interface ProjectData {
     | "retail"
     | "jasa"
     | "travel"
-    | "properti";
+    | "properti"
+    | "beauty"
+    | "florist";
   categoryLabel: string;
   tagline: string;
   description: string;
