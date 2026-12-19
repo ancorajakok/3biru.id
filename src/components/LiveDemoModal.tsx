@@ -28,7 +28,11 @@ export interface ProjectData {
     | "travel"
     | "properti"
     | "beauty"
-    | "florist";
+    | "florist"
+    | "kreatif"
+    | "produksi"
+    | "petshop"
+    | "olahraga";
   categoryLabel: string;
   tagline: string;
   description: string;

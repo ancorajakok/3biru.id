@@ -19,6 +19,144 @@ export default function Portfolio() {
 
   const projects: ProjectData[] = [
     {
+      id: "rasa-berkah-catering",
+      title: "Rasa Berkah Catering & Aqiqah",
+      category: "kuliner",
+      categoryLabel: "Catering, Nasi Box & Paket Aqiqah",
+      tagline: "Nasi Box Kantor, Prasmanan, Tumpeng & Paket Aqiqah Halal",
+      description:
+        "Website pemesanan Rasa Berkah Catering & Aqiqah untuk nasi box kantor/acara, snack box rapat & pengajian, prasmanan, tumpeng, hingga paket aqiqah siap saji lengkap dokumentasi penyembelihan. Dilengkapi katalog paket transparan, pilihan menu lauk & nasi, serta simulasi order cepat langsung via WhatsApp.",
+      badge: "Paket Aqiqah & Nasi Box WA",
+      url: "cateringgg.netlify.app",
+      liveUrl: "https://cateringgg.netlify.app",
+      stats: "Pilih paket nasi box, prasmanan & aqiqah terima beres via WA",
+      client: "Rasa Berkah Catering & Aqiqah",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website catering & paket aqiqah seperti demo Rasa Berkah Catering (cateringgg.netlify.app)",
+      features: [
+        "Katalog Nasi Box Kantor, Snack Box, Tumpeng & Prasmanan",
+        "Paket Aqiqah Halal Lengkap Foto/Video Sembelih & Kartu Ucapan",
+        "Pilihan Varian Menu & Kalkulasi Jumlah Porsi Transparan",
+        "Format Order Acara & Tanggal Kirim Langsung ke WhatsApp",
+      ],
+    },
+    {
+      id: "kala-lensa-studio",
+      title: "Kala Lensa Photo Studio",
+      category: "kreatif",
+      categoryLabel: "Studio Foto, Self-Photo & Foto Produk",
+      tagline: "Studio Foto Editorial, Wisuda, Prewedding & Katalog Produk",
+      description:
+        "Website profil dan booking jadwal Kala Lensa Photo Studio. Menyediakan paket foto wisuda editorial, potret keluarga, prewedding casual, self-photo, hingga foto katalog produk high-res plus klip vertikal untuk Reels & TikTok. Dilengkapi pemilih paket & slot jam studio, fasilitas full AC, gratis pengarah pose, dan booking instan via WhatsApp.",
+      badge: "Booking Slot Studio & Paket Foto",
+      url: "studiofotoo.netlify.app",
+      liveUrl: "https://studiofotoo.netlify.app",
+      stats: "Pilih paket foto & kunci slot jam studio tanpa antre via WA",
+      client: "Kala Lensa Photo Studio",
+      location: "Jakarta Selatan, Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website studio foto & booking slot jam seperti demo Kala Lensa Photo Studio (studiofotoo.netlify.app)",
+      features: [
+        "Katalog Paket Wisuda, Keluarga, Prewedding & Foto Produk",
+        "Sistem Pilih Slot Jam Studio & Kunci Jadwal via WhatsApp",
+        "Showcase Hasil Foto Editorial & Info Fasilitas Studio",
+        "Pengiriman File Cepat Google Drive & Transparansi Tarif",
+      ],
+    },
+    {
+      id: "jahit-karya-konveksi",
+      title: "Jahit Karya Konveksi & Sablon",
+      category: "produksi",
+      categoryLabel: "Konveksi, Sablon & Bordir Custom",
+      tagline: "Vendor Kaos, Kemeja PDH/PDL, Jaket & Bordir Harga Pabrik",
+      description:
+        "Website vendor B2B & komunitas Jahit Karya Konveksi & Sablon. Menyediakan produksi kaos combed 30s, kemeja PDH/PDL, jaket organisasi, totebag, dan bordir komputer 12 kepala di workshop sendiri tanpa perantara. Dilengkapi estimasi order minimal 12 pcs, gratis mockup desain sebelum cetak, dan konsultasi penawaran langsung via WhatsApp.",
+      badge: "Estimasi Order & Mockup Gratis",
+      url: "konveksiii.netlify.app",
+      liveUrl: "https://konveksiii.netlify.app",
+      stats: "Hitung estimasi produksi kaos/PDH & minta mockup gratis via WA",
+      client: "Jahit Karya Konveksi & Sablon",
+      location: "Bandung, Jawa Barat",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website vendor konveksi & sablon seperti demo Jahit Karya Konveksi (konveksiii.netlify.app)",
+      features: [
+        "Katalog Produksi Kaos Event, Kemeja PDH/PDL, Jaket & Bordir",
+        "Estimasi Harga Pabrik & Minimal Order Transparan (Mulai 12 Pcs)",
+        "Layanan Gratis Mockup Desain & Standar Quality Control",
+        "Form Konsultasi Spesifikasi Bahan & Deadline ke WhatsApp",
+      ],
+    },
+    {
+      id: "kromatik-printlab",
+      title: "Kromatik PrintLab (Percetakan & Kemasan)",
+      category: "produksi",
+      categoryLabel: "Digital Printing, Spanduk & Kemasan",
+      tagline: "Cetak Spanduk, Stiker Kemasan & Brosur — Hitung Harga 10 Detik",
+      description:
+        "Website digital printing Kromatik PrintLab untuk cetak spanduk meteran, stiker label kemasan UMKM, brosur, dan materi promosi satuan maupun partai besar dengan layanan same-day/ditunggu. Dilengkapi kalkulator harga cetak otomatis berdasarkan ukuran, bahan, dan finishing, panduan kirim file desain CMYK 300 DPI, serta order cepat via WhatsApp.",
+      badge: "Kalkulator Cetak & Same-Day WA",
+      url: "percetakann.netlify.app",
+      liveUrl: "https://percetakann.netlify.app",
+      stats: "Hitung harga cetak meteran/lembaran otomatis dalam 10 detik via WA",
+      client: "Kromatik PrintLab",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website percetakan & kalkulator harga cetak seperti demo Kromatik PrintLab (percetakann.netlify.app)",
+      features: [
+        "Kalkulator Harga Cetak Otomatis (Ukuran, Bahan & Finishing)",
+        "Layanan Cetak Spanduk, Stiker Kemasan UMKM & Brosur Same-Day",
+        "Panduan Teknis File Cetak (Bleed 3mm, CMYK 300 DPI)",
+        "Kirim Rincian Order & Link Desain Langsung ke WhatsApp Admin",
+      ],
+    },
+    {
+      id: "kumapet-care-hotel",
+      title: "KumaPet Care & Hotel (Pet Shop & Grooming)",
+      category: "petshop",
+      categoryLabel: "Pet Grooming Steril, Pet Hotel & Shop",
+      tagline: "Grooming Steril UV, Pet Hotel Full AC & Antar-Jemput Pet Taxi",
+      description:
+        "Website layanan hewan peliharaan KumaPet Care & Hotel. Menyediakan grooming mandi sehat & anti-kutu/jamur, penginapan Pet Hotel full AC dengan kandang privat steril UV dan update foto/video 2x sehari, layanan antar-jemput Pet Taxi ke rumah, serta katalog kebutuhan pet shop lengkap kalkulator estimasi dan booking 1 menit via WhatsApp.",
+      badge: "Kalkulator Grooming & Pet Hotel",
+      url: "petshoppppp.netlify.app",
+      liveUrl: "https://petshoppppp.netlify.app",
+      stats: "Cek estimasi grooming/hotel anabul & booking Pet Taxi via WA",
+      client: "KumaPet Care & Hotel",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website pet shop, grooming & pet hotel seperti demo KumaPet Care & Hotel (petshoppppp.netlify.app)",
+      features: [
+        "Kalkulator Estimasi Biaya Grooming & Penginapan Pet Hotel",
+        "SOP Keamanan Steril UV, Kandang Privat & Update Video 2x Sehari",
+        "Katalog Kebutuhan Pet Shop & Layanan Jemput Pet Taxi",
+        "Booking Jadwal Grooming & Check-in Anabul via WhatsApp",
+      ],
+    },
+    {
+      id: "apexcourt-sport-arena",
+      title: "ApexCourt Sport Arena (Booking Lapangan)",
+      category: "olahraga",
+      categoryLabel: "Booking Lapangan Olahraga & Sport Venue",
+      tagline: "Booking Lapangan Badminton, Mini Soccer, Futsal & Padel",
+      description:
+        "Website reservasi venue olahraga ApexCourt Sport Arena dengan 4 cabang olahraga (Badminton, Mini Soccer, Futsal, Padel) dan 9 lapangan standar turnamen. Pengunjung bisa mengecek slot jam kosong, memilih lapangan, menambahkan sewa perlengkapan, melihat total biaya & skema DP 50% otomatis, lalu mengunci jadwal main dalam 30 detik via WhatsApp.",
+      badge: "Cek Slot Kosong & Booking Court",
+      url: "bookinglapanganolahraga.netlify.app",
+      liveUrl: "https://bookinglapanganolahraga.netlify.app",
+      stats: "Cek slot jam lapangan, sewa alat & kunci jadwal DP 50% via WA",
+      client: "ApexCourt Sport Arena",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website booking lapangan olahraga seperti demo ApexCourt Sport Arena (bookinglapanganolahraga.netlify.app)",
+      features: [
+        "Pemilih Cabang Olahraga (Badminton, Mini Soccer, Futsal, Padel)",
+        "Cek Ketersediaan Slot Jam Kosong & Total Biaya Otomatis",
+        "Tambahan Sewa Perlengkapan & Diskon Paket Member",
+        "Kunci Jadwal Lapangan & Konfirmasi DP 50% Langsung via WhatsApp",
+      ],
+    },
+    {
       id: "bening-express-laundry",
       title: "Bening Express Laundry",
       category: "jasa",
@@ -394,14 +532,18 @@ export default function Portfolio() {
       : projects.filter((p) => p.category === activeCategory);
 
   const categories = [
-    { id: "all", label: "Semua Portofolio (16)" },
+    { id: "all", label: "Semua Portofolio (22)" },
+    { id: "kuliner", label: "Kuliner, Catering & Oleh-Oleh (3)" },
+    { id: "kreatif", label: "Studio Foto & Kreatif (1)" },
+    { id: "produksi", label: "Konveksi & Percetakan (2)" },
+    { id: "petshop", label: "Pet Shop & Grooming (1)" },
+    { id: "olahraga", label: "Booking Lapangan Olahraga (1)" },
     { id: "jasa", label: "Jasa & Home Service (2)" },
     { id: "beauty", label: "Barber & Salon (1)" },
     { id: "florist", label: "Florist & Gift (1)" },
     { id: "travel", label: "Rental Mobil & Travel (1)" },
     { id: "properti", label: "Properti & KPR (1)" },
     { id: "fnb", label: "Restoran & Kafe (2)" },
-    { id: "kuliner", label: "Oleh-Oleh & Kuliner (2)" },
     { id: "klinik", label: "Klinik & Kesehatan (2)" },
     { id: "bangunan", label: "Toko Bangunan (1)" },
     { id: "otomotif", label: "Bengkel Mobil (1)" },
@@ -421,7 +563,7 @@ export default function Portfolio() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            16 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
+            22 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
           </h2>
 
           <p className="text-base text-slate-600 leading-relaxed font-normal">
@@ -446,7 +588,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Projects Grid: 16 Real Projects */}
+        {/* Projects Grid: 22 Real Projects */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredProjects.map((project, idx) => (
             <div
