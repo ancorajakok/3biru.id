@@ -19,6 +19,75 @@ export default function Portfolio() {
 
   const projects: ProjectData[] = [
     {
+      id: "swarna-wedding-atelier",
+      title: "Swarna Wedding Atelier (WO & Dekorasi)",
+      category: "event",
+      categoryLabel: "Wedding Organizer, Dekorasi & All-In",
+      tagline: "Simulasi Paket Pernikahan, Dekorasi Pelaminan & Cek Tanggal WO",
+      description:
+        "Website resmi Swarna Wedding Atelier untuk layanan Wedding Organizer, dekorasi pelaminan, hingga paket pernikahan All-In (dari Intimate Akad sampai Resepsi Gedung). Dilengkapi kalkulator simulasi biaya pernikahan berdasarkan skala tamu & konsep dekorasi, alur persiapan H-180, skema termin DP 30%, serta pengiriman proposal rencana nikah langsung ke WhatsApp tim WO.",
+      badge: "Simulasi Biaya & Cek Tanggal WO",
+      url: "weddingorganizerdekorasi.netlify.app",
+      liveUrl: "https://weddingorganizerdekorasi.netlify.app",
+      stats: "Simulasi biaya paket wedding, konsep dekorasi & cek tanggal via WA",
+      client: "Swarna Wedding Atelier",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website wedding organizer & dekorasi seperti demo Swarna Wedding Atelier (weddingorganizerdekorasi.netlify.app)",
+      features: [
+        "Kalkulator Simulasi Biaya Wedding (Skala Tamu, Konsep & Vendor)",
+        "Katalog Paket Intimate Akad hingga Resepsi Gedung All-In",
+        "Alur Pendampingan H-180 & Transparansi Termin DP 30%",
+        "Kirim Proposal Rencana Pernikahan & Cek Tanggal ke WhatsApp",
+      ],
+    },
+    {
+      id: "aksara-smart-academy",
+      title: "Aksara Smart Academy (Bimbel & Kursus)",
+      category: "edukasi",
+      categoryLabel: "Bimbel, Les Privat & Lembaga Kursus",
+      tagline: "Bimbel SD–SMA/UTBK, Bahasa Inggris & CPNS dengan Free Trial 1×",
+      description:
+        "Website pendaftaran dan informasi program Aksara Smart Academy untuk bimbel kelas tatap muka (maks. 8 siswa/kelas), les privat ke rumah, dan kelas online jenjang SD, SMP, SMA/UTBK, Bahasa Inggris, hingga CPNS/BUMN. Dilengkapi simulator biaya belajar, profil metode & tentor terseleksi, laporan evaluasi berkala, serta formulir daftar Free Trial 1× via WhatsApp.",
+      badge: "Simulator Biaya & Daftar Free Trial",
+      url: "bimbelll.netlify.app",
+      liveUrl: "https://bimbelll.netlify.app",
+      stats: "Hitung estimasi biaya belajar & jadwalkan Free Trial 1× via WA",
+      client: "Aksara Smart Academy",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website bimbel, les privat & kursus seperti demo Aksara Smart Academy (bimbelll.netlify.app)",
+      features: [
+        "Simulator Biaya Program Belajar (Tatap Muka, Privat & Online)",
+        "Daftar Program SD, SMP, SMA/UTBK, Bahasa Inggris & CPNS/BUMN",
+        "Transparansi Laporan Evaluasi & Jaminan Bebas Ganti Tentor",
+        "Formulir Pendaftaran Sesi Coba Gratis (Free Trial 1×) via WhatsApp",
+      ],
+    },
+    {
+      id: "karsa-living-interior",
+      title: "Karsa Living Interior (Kitchen Set & Wardrobe)",
+      category: "interior",
+      categoryLabel: "Custom Kitchen Set, Wardrobe & Interior",
+      tagline: "Workshop Produksi Langsung — Estimasi Meter Lari dalam 10 Detik",
+      description:
+        "Website workshop jasa interior Karsa Living Interior untuk pembuatan custom kitchen set, lemari wardrobe, dan backdrop TV dengan produksi workshop sendiri tanpa sub-kontraktor. Dilengkapi kalkulator estimasi harga per meter lari otomatis, perbandingan material Plywood HPL Taco vs PVC Anti-Rayap 18mm, portofolio ruang, garansi konstruksi 1 tahun, dan jadwal survei ukur gratis via WhatsApp.",
+      badge: "Kalkulator Meter Lari & Survei Gratis",
+      url: "customkitchensetwardrobejasainterior.netlify.app",
+      liveUrl: "https://customkitchensetwardrobejasainterior.netlify.app",
+      stats: "Hitung estimasi interior per meter lari & jadwal survei gratis via WA",
+      client: "Karsa Living Interior",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website custom kitchen set & jasa interior seperti demo Karsa Living Interior (customkitchensetwardrobejasainterior.netlify.app)",
+      features: [
+        "Kalkulator Estimasi Harga per Meter Lari Otomatis dalam 10 Detik",
+        "Komparasi Material Plywood HPL Taco vs PVC Anti-Rayap 18mm",
+        "Portofolio Ruang Kitchen Set, Wardrobe, Backdrop TV & Alur Kerja",
+        "Form Jadwal Survei Ukur Lokasi & Desain 3D Langsung ke WhatsApp",
+      ],
+    },
+    {
       id: "rasa-berkah-catering",
       title: "Rasa Berkah Catering & Aqiqah",
       category: "kuliner",
@@ -532,7 +601,10 @@ export default function Portfolio() {
       : projects.filter((p) => p.category === activeCategory);
 
   const categories = [
-    { id: "all", label: "Semua Portofolio (22)" },
+    { id: "all", label: "Semua Portofolio (25)" },
+    { id: "event", label: "Wedding & Event (1)" },
+    { id: "edukasi", label: "Bimbel & Pendidikan (1)" },
+    { id: "interior", label: "Interior & Kitchen Set (1)" },
     { id: "kuliner", label: "Kuliner, Catering & Oleh-Oleh (3)" },
     { id: "kreatif", label: "Studio Foto & Kreatif (1)" },
     { id: "produksi", label: "Konveksi & Percetakan (2)" },
@@ -563,7 +635,7 @@ export default function Portfolio() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            22 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
+            25 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
           </h2>
 
           <p className="text-base text-slate-600 leading-relaxed font-normal">
@@ -588,7 +660,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Projects Grid: 22 Real Projects */}
+        {/* Projects Grid: 25 Real Projects */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredProjects.map((project, idx) => (
             <div

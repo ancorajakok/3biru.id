@@ -32,7 +32,10 @@ export interface ProjectData {
     | "kreatif"
     | "produksi"
     | "petshop"
-    | "olahraga";
+    | "olahraga"
+    | "event"
+    | "edukasi"
+    | "interior";
   categoryLabel: string;
   tagline: string;
   description: string;
