@@ -39,7 +39,7 @@ export default function PortofolioPage() {
 
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-slate-300 text-[#070F1E] font-mono text-xs font-bold uppercase tracking-wider rounded-full">
             <span className="w-2 h-2 bg-[#0047FF] rounded-full inline-block" />
-            <span>KATALOG SHOWCASE • 25 LIVE DEMO AKTIF</span>
+            <span>KATALOG SHOWCASE • 28 LIVE DEMO AKTIF</span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#070F1E] tracking-tight max-w-4xl leading-[1.15]">
@@ -48,12 +48,12 @@ export default function PortofolioPage() {
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-3xl leading-relaxed font-normal">
-            Eksplorasi 25 contoh website fungsional untuk aneka sektor: wedding organizer & dekorasi, bimbel & kursus, custom kitchen set & interior, catering & aqiqah, studio foto, konveksi & sablon, percetakan digital, pet shop & grooming, booking lapangan olahraga, laundry express, barbershop & salon, florist, service AC, rental mobil & travel, properti & KPR, klinik, bengkel, toko elektronik, restoran, kafe, oleh-oleh, toko bangunan, hotel, dan dental care. Klik tombol <strong>'Lihat Live Demo'</strong> untuk mencoba langsung sistem pemesanan interaktif.
+            Eksplorasi 28 contoh website fungsional untuk aneka sektor: travel umroh & wisata halal, shoe & bag spa, biro legalitas PT/CV/HAKI & pajak, wedding organizer, bimbel & kursus, custom kitchen set & interior, catering & aqiqah, studio foto, konveksi & percetakan, pet shop, booking lapangan olahraga, laundry, barbershop & salon, florist, service AC, rental mobil, properti & KPR, klinik, bengkel, toko elektronik, restoran, kafe, oleh-oleh, toko bangunan, hotel, dan dental care. Klik tombol <strong>'Lihat Live Demo'</strong> untuk mencoba langsung sistem pemesanan interaktif.
           </p>
         </div>
       </section>
 
-      {/* Main Portfolio Showcase with 25 Live Demos */}
+      {/* Main Portfolio Showcase with 28 Live Demos */}
       <Portfolio />
 
       {/* 4-Step Process Section */}

@@ -19,6 +19,75 @@ export default function Portfolio() {
 
   const projects: ProjectData[] = [
     {
+      id: "qibla-safar-travel",
+      title: "Qibla Safar Travel (Umroh & Wisata Halal)",
+      category: "travel",
+      categoryLabel: "Travel Umroh, Haji Khusus & Wisata Halal",
+      tagline: "Penyelenggara Resmi PPIU Kemenag — Cek Seat & Biaya Jamaah",
+      description:
+        "Website resmi penyelenggara perjalanan ibadah Qibla Safar Travel untuk paket Umroh Reguler, VIP, Plus Turki, Haji Khusus, dan Wisata Halal berizin resmi PPIU Kemenag RI. Dilengkapi jadwal keberangkatan transparan (maskapai direct flight, jarak hotel 50m–200m ke Masjidil Haram), kalkulator biaya kamar sekeluarga, panduan 5 Pasti Umroh, serta kunci seat langsung via WhatsApp.",
+      badge: "Kalkulator Jamaah & Kunci Seat",
+      url: "travelumrohhajikhususwisatahalal.netlify.app",
+      liveUrl: "https://travelumrohhajikhususwisatahalal.netlify.app",
+      stats: "Hitung biaya jamaah sekeluarga & kunci kursi keberangkatan via WA",
+      client: "Qibla Safar Travel",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website travel umroh, haji khusus & wisata halal seperti demo Qibla Safar Travel (travelumrohhajikhususwisatahalal.netlify.app)",
+      features: [
+        "Katalog Paket Umroh VIP ★5, Reguler ★4, Plus Turki & Haji Khusus",
+        "Kalkulator Simulasi Biaya Jamaah & Pilihan Tipe Kamar Sekeluarga",
+        "Transparansi Legalitas PPIU Kemenag, Maskapai & Jarak Hotel",
+        "Booking Seat Keberangkatan & Konsultasi Manasik Langsung via WA",
+      ],
+    },
+    {
+      id: "klinsole-lab",
+      title: "KlinSole Lab (Shoe, Bag & Leather Care)",
+      category: "jasa",
+      categoryLabel: "Shoe & Bag Spa, Cuci Sepatu & Repaint",
+      tagline: "Deep Clean Sneakers, Unyellowing, Repaint & Perawatan Tas Kulit",
+      description:
+        "Website layanan perawatan sepatu dan tas KlinSole Lab dengan formula cleaner khusus non-deterjen pH-netral. Menyediakan Deep Clean sneakers, Unyellowing sol menguning, Repaint warna pudar, hingga spa tas kulit branded. Dilengkapi kalkulator order otomatis dengan diskon bundling ≥3 item, pratinjau sebelum-sesudah, panduan bahan, serta penjadwalan kurir jemput gratis via WhatsApp.",
+      badge: "Kalkulator Spa & Jemput Kurir",
+      url: "shoebagspacucisepaturepaintperawatan.netlify.app",
+      liveUrl: "https://shoebagspacucisepaturepaintperawatan.netlify.app",
+      stats: "Hitung estimasi treatment, diskon bundling & panggil kurir via WA",
+      client: "KlinSole Lab",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website shoe & bag spa cuci sepatu seperti demo KlinSole Lab (shoebagspacucisepaturepaintperawatan.netlify.app)",
+      features: [
+        "Daftar Treatment Lengkap (Deep Clean, Unyellowing, Repaint & Tas Kulit)",
+        "Kalkulator Biaya Otomatis + Diskon Bundling s/d 15% (≥3 Item)",
+        "Pratinjau Hasil Sebelum–Sesudah & Panduan Perawatan Bahan",
+        "Penjadwalan Kurir Gratis Antar-Jemput Langsung ke WhatsApp",
+      ],
+    },
+    {
+      id: "pranata-legal-tax",
+      title: "Pranata Legal & Tax (Pendirian PT, CV & HAKI)",
+      category: "legal",
+      categoryLabel: "Biro Legalitas Usaha (PT, CV, HAKI) & Pajak",
+      tagline: "Pendirian PT/CV, Daftar Merek HAKI & Konsultan Pajak All-In",
+      description:
+        "Website resmi biro legalitas dan konsultan pajak Pranata Legal & Tax yang terintegrasi sistem AHU, OSS-RBA, DJKI, dan DJP. Melayani pendirian PT, PT Perorangan, CV, pendaftaran merek HAKI, hingga pelaporan pajak dengan estimasi terbit 3–7 hari kerja. Dilengkapi simulator biaya & syarat dokumen, komparasi PT Perorangan vs CV vs PT, serta konsultasi langsung ke WhatsApp tim legal.",
+      badge: "Simulator Legalitas & Beda PT/CV",
+      url: "birolegalitasusahaptcvhakikonsultanpa.netlify.app",
+      liveUrl: "https://birolegalitasusahaptcvhakikonsultanpa.netlify.app",
+      stats: "Cek simulasi biaya pendirian PT/CV/HAKI & syarat dokumen via WA",
+      client: "Pranata Legal & Tax",
+      location: "Indonesia",
+      whatsappMessage:
+        "Halo 3Biru, saya tertarik ingin membuat website biro legalitas usaha PT/CV/HAKI & konsultan pajak seperti demo Pranata Legal & Tax (birolegalitasusahaptcvhakikonsultanpa.netlify.app)",
+      features: [
+        "Simulator Biaya & Cek Syarat Dokumen (PT, CV, HAKI & Pajak)",
+        "Tabel Perbandingan Lengkap PT Perorangan vs CV vs PT",
+        "Transparansi Biaya All-In (Akta Notaris, SK AHU, NIB OSS-RBA & NPWP)",
+        "Alur Kerja Terpantau 3–7 Hari Kerja & Konsultasi WhatsApp",
+      ],
+    },
+    {
       id: "swarna-wedding-atelier",
       title: "Swarna Wedding Atelier (WO & Dekorasi)",
       category: "event",
@@ -601,7 +670,10 @@ export default function Portfolio() {
       : projects.filter((p) => p.category === activeCategory);
 
   const categories = [
-    { id: "all", label: "Semua Portofolio (25)" },
+    { id: "all", label: "Semua Portofolio (28)" },
+    { id: "travel", label: "Travel, Umroh & Rental (2)" },
+    { id: "jasa", label: "Jasa & Home Service (3)" },
+    { id: "legal", label: "Legalitas & Konsultan (1)" },
     { id: "event", label: "Wedding & Event (1)" },
     { id: "edukasi", label: "Bimbel & Pendidikan (1)" },
     { id: "interior", label: "Interior & Kitchen Set (1)" },
@@ -610,10 +682,8 @@ export default function Portfolio() {
     { id: "produksi", label: "Konveksi & Percetakan (2)" },
     { id: "petshop", label: "Pet Shop & Grooming (1)" },
     { id: "olahraga", label: "Booking Lapangan Olahraga (1)" },
-    { id: "jasa", label: "Jasa & Home Service (2)" },
     { id: "beauty", label: "Barber & Salon (1)" },
     { id: "florist", label: "Florist & Gift (1)" },
-    { id: "travel", label: "Rental Mobil & Travel (1)" },
     { id: "properti", label: "Properti & KPR (1)" },
     { id: "fnb", label: "Restoran & Kafe (2)" },
     { id: "klinik", label: "Klinik & Kesehatan (2)" },
@@ -635,7 +705,7 @@ export default function Portfolio() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            25 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
+            28 Contoh Website yang Sudah Aktif & Siap Anda Uji Coba
           </h2>
 
           <p className="text-base text-slate-600 leading-relaxed font-normal">
@@ -660,7 +730,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Projects Grid: 25 Real Projects */}
+        {/* Projects Grid: 28 Real Projects */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredProjects.map((project, idx) => (
             <div

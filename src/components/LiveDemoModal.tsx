@@ -35,7 +35,8 @@ export interface ProjectData {
     | "olahraga"
     | "event"
     | "edukasi"
-    | "interior";
+    | "interior"
+    | "legal";
   categoryLabel: string;
   tagline: string;
   description: string;
